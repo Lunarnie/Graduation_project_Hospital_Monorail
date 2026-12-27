@@ -1,0 +1,7 @@
+department,weight,lambda_W_to_i,lambda_i_to_L
+Emergency,0.200000,1.644934,1.409611
+ICU,0.200000,1.644934,1.409611
+Operating Room,0.150000,1.233701,1.057208
+Internal Medicine,0.170000,1.398194,1.198170
+Pediatrics,0.120000,0.986961,0.845767
+General Ward,0.160000,1.315947,1.127689
