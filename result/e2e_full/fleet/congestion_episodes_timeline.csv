@@ -1,0 +1,2 @@
+﻿alpha,vehicles,wait_bays,seed,start_h,end_h,duration_min,recovered,time_to_peak_min,peak_queue,peak_waiting_vehicles,trigger,dominant_blocker,dominant_blocker_category,dominant_blocker_vehicle_min
+0.2,3,3,20261010,175.5,176.25,45.0,True,0.0,14,1,queue,resource:lift,lift_cabin,1.83

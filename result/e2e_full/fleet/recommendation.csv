@@ -1,0 +1,13 @@
+﻿vehicles,wait_bays,pass_all_alphas,worst_congestion_fraction,worst_mean_max_episode_min,worst_routine_P95_response_min,failed_criteria
+3,1,False,0.0065,54.4,39.6,a=0.05:P_urgent_lo95=0.863<0.9 | a=0.1:P_urgent_lo95=0.831<0.9 | a=0.2:rho_hi95=0.883>0.85 | a=0.2:P_urgent_lo95=0.720<0.9
+3,3,False,0.0065,54.4,39.6,a=0.05:P_urgent_lo95=0.863<0.9 | a=0.1:P_urgent_lo95=0.832<0.9 | a=0.2:rho_hi95=0.883>0.85 | a=0.2:P_urgent_lo95=0.721<0.9
+3,6,False,0.0065,54.4,39.6,a=0.05:P_urgent_lo95=0.863<0.9 | a=0.1:P_urgent_lo95=0.832<0.9 | a=0.2:rho_hi95=0.883>0.85 | a=0.2:P_urgent_lo95=0.721<0.9
+4,1,False,0.0,0.0,26.8,a=0.2:deadlock/stall/leak runs=1/0/0
+4,3,True,0.0,0.0,26.8,
+4,6,True,0.0,0.0,26.8,
+5,1,True,0.0,0.0,23.4,
+5,3,True,0.0,0.0,23.4,
+5,6,True,0.0,0.0,23.4,
+6,1,False,0.0,0.0,22.8,a=0.2:deadlock/stall/leak runs=1/0/0
+6,3,True,0.0,0.0,22.8,
+6,6,True,0.0,0.0,22.8,

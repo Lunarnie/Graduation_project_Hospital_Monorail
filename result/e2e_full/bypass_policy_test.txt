@@ -1,0 +1,2 @@
+BYPASS POLICY TESTS OK
+reverse_arcs=40; C_to_B_path=18 edges; L1/L2 locks independent; S3 reservation guarded; L2 delivery allowed; wait-vs-detour cost test passed

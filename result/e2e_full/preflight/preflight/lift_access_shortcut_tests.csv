@@ -1,0 +1,7 @@
+﻿floor,origin,destination,baseline_path,travel_time_min,uses_central_bypass,uses_wait_branch,uses_same_floor_landing,uses_vertical_lift,valid_route,note
+F1,A,D,F1_L1_A -> BYPASS_F1_TOP_L1 -> BYPASS_F1_IN_L1 -> S3_F1_L1 -> BYPASS_F1_OUT_L1 -> BYPASS_F1_BOTTOM_L1 -> F1_L1_D,0.303965,True,False,False,False,True,Clockwise-only mainline; two-way bypass arcs are protected by independent per-floor/per-lane directional locks; WAIT and X1/X2 are separate.
+F2,E,H,F2_L1_E -> BYPASS_F2_TOP_L1 -> BYPASS_F2_IN_L1 -> S3_F2_L1 -> BYPASS_F2_OUT_L1 -> BYPASS_F2_BOTTOM_L1 -> F2_L1_H,0.303965,True,False,False,False,True,Clockwise-only mainline; two-way bypass arcs are protected by independent per-floor/per-lane directional locks; WAIT and X1/X2 are separate.
+F1,S3_F1_L1,X1,S3_F1_L1 -> S3_F1_WAIT -> F1_WAIT_0 -> X1,0.142,False,True,True,False,True,"S3 L1 turnout to third WAIT siding, then one physical X1 landing."
+F1,S3_F1_L2,X1,S3_F1_L2 -> S3_F1_WAIT -> F1_WAIT_0 -> X1,0.142,False,True,True,False,True,"S3 L2 turnout to third WAIT siding, then one physical X1 landing."
+F2,S3_F2_L1,X2,S3_F2_L1 -> S3_F2_WAIT -> F2_WAIT_0 -> X2,0.142,False,True,True,False,True,"S3 L1 turnout to third WAIT siding, then one physical X2 landing."
+F2,S3_F2_L2,X2,S3_F2_L2 -> S3_F2_WAIT -> F2_WAIT_0 -> X2,0.142,False,True,True,False,True,"S3 L2 turnout to third WAIT siding, then one physical X2 landing."

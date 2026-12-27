@@ -1,0 +1,5 @@
+﻿K,vehicles,pass_every_alpha,alphas_tested,failed_alphas,deadlock_free_all_replications,system_integrity_all_replications,interpretation
+4,3,False,0.0;0.05;0.1;0.2,0.05;0.1;0.2,True,True,"FAIL / insufficient evidence under at least one alpha, or a deadlock / global stall / resource leak observed; inspect CI, integrity counts and unserved tasks"
+4,4,True,0.0;0.05;0.1;0.2,,True,True,PASS under tested assumptions
+4,5,True,0.0;0.05;0.1;0.2,,True,True,PASS under tested assumptions
+4,6,True,0.0;0.05;0.1;0.2,,True,True,PASS under tested assumptions

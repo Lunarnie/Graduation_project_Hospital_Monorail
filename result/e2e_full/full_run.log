@@ -1,0 +1,77 @@
+[1/4] Compile Python modules and regression tests
+[2/4] Bypass/topology policy regression
+BYPASS POLICY TESTS OK
+reverse_arcs=40; C_to_B_path=18 edges; L1/L2 locks independent; S3 reservation guarded; L2 delivery allowed; wait-vs-detour cost test passed
+[3/4] Lift-priority regression (includes a REAL non-preemptive booking)
+PASS: urgent-first, routine aging, FIFO key, waiter arbitration, REAL booking non-preemption, booking-owner regression, no-stall regression
+[4/4] Curve resource-leak mutation test
+fixed (curve released)       leaks=0 ex='' completed=915 deadlock=0 global_stall=0
+MUTANT (curve omitted)       leaks=8 ex='curve:F1:BYPASS_ENTRY:BYPASS_L1;curve:F1:BYPASS_ENTRY:BYPASS_L2;curve:' completed=0 deadlock=0 global_stall=1
+TWO-LOOP MONORAIL — Dijkstra + Network-DES K=4 v4.9 (priority lift queue, two-way bypass interlocks, clockwise mainline, S3/WAIT siding)
+Graph nodes=204; directed edges=303; logical unreachable pairs=0
+Footprint=1000 x 2000 mm; outer R=280 mm; lane offset=80 mm; inner R=200 mm
+Central bypass straight: L1=1440 mm; L2=1600 mm (from current tangent coordinates); connector=140 mm (CAD provisional)
+Prototype speed=10 m/min; scale factor=1; K fixed=4; test fleet c=(3, 4, 5, 6)
+Vehicle envelope=145 mm (provisional); tail-clear time=1.05 s; max block discretization=200 mm
+CPU workers=3
+Preflight: 128 replications; 100 h each; common seeds across alpha/c.
+Completed preflight: 6/128
+Completed preflight: 12/128
+Completed preflight: 18/128
+Completed preflight: 24/128
+Completed preflight: 30/128
+Completed preflight: 36/128
+Completed preflight: 42/128
+Completed preflight: 48/128
+Completed preflight: 54/128
+Completed preflight: 60/128
+Completed preflight: 66/128
+Completed preflight: 72/128
+Completed preflight: 78/128
+Completed preflight: 84/128
+Completed preflight: 90/128
+Completed preflight: 96/128
+Completed preflight: 102/128
+Completed preflight: 108/128
+Completed preflight: 114/128
+Completed preflight: 120/128
+Completed preflight: 126/128
+Completed preflight: 128/128
+Preflight PASSED: 128 replications; zero deadlocks, zero global stalls, zero resource leaks, positive completions, finite rho.
+Preflight outputs saved to: /tmp/claude-0/-home-claude/2308216a-127a-5804-bd40-5a581852d152/scratchpad/proj/Monorail_v49_booking_fix/e2e_full/preflight/preflight
+[grid] 384 replications (4 alpha x 3 bays x 4 c x 8 seeds), 250 h each
+Completed grid: 19/384
+Completed grid: 38/384
+Completed grid: 57/384
+Completed grid: 76/384
+Completed grid: 95/384
+Completed grid: 114/384
+Completed grid: 133/384
+Completed grid: 152/384
+Completed grid: 171/384
+Completed grid: 190/384
+Completed grid: 209/384
+Completed grid: 228/384
+Completed grid: 247/384
+Completed grid: 266/384
+Completed grid: 285/384
+Completed grid: 304/384
+Completed grid: 323/384
+Completed grid: 342/384
+Completed grid: 361/384
+Completed grid: 380/384
+Completed grid: 384/384
+[grid] done in 12.9 min
+[timeline] 4 runs with full snapshots (alpha=0.2, bays=3)
+Completed timeline: 1/4
+Completed timeline: 2/4
+Completed timeline: 3/4
+Completed timeline: 4/4
+[charts] fig1_rho_over_time.png, fig2_backlog_over_time.png, fig3_throughput_over_time.png, fig4_resource_utilization_over_time.png, fig5_fleet_bay_comparison.png, fig6_bottleneck_by_category.png
+[recommendation] {'vehicles': 4, 'wait_bays': 3, 'pass_all_alphas': True, 'worst_congestion_fraction': 0.0, 'worst_mean_max_episode_min': 0.0, 'worst_routine_P95_response_min': 26.8, 'failed_criteria': ''}
+outputs -> /tmp/claude-0/-home-claude/2308216a-127a-5804-bd40-5a581852d152/scratchpad/proj/Monorail_v49_booking_fix/e2e_full/fleet
+Rebuilt e2e_full/fleet/grid_summary.csv; groups=48; replications=384
+  bypass_reroutes: mean=0.000000, total=0.000000
+  bypass_wait_events: mean=4.526042, total=1738.000000
+  bypass_wait_total_min: mean=0.105758, total=40.610896
+E2E full OK

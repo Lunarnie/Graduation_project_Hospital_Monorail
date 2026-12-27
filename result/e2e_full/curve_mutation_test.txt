@@ -1,0 +1,2 @@
+fixed (curve released)       leaks=0 ex='' completed=915 deadlock=0 global_stall=0
+MUTANT (curve omitted)       leaks=8 ex='curve:F1:BYPASS_ENTRY:BYPASS_L1;curve:F1:BYPASS_ENTRY:BYPASS_L2;curve:' completed=0 deadlock=0 global_stall=1

@@ -1,0 +1,2 @@
+﻿test,occupied_station_node,staging_node,baseline_path_to_L1,baseline_min,staging_path,staging_min,uses_L2,uses_S1,uses_S2,staging_route_found
+B_to_C_L2_staging_when_C_L1_occupied,F1_L1_C,F1_L2_C,F1_L1_B -> JR_F1 -> F1_L1_LANE_SWITCH_S2 -> F1_L1_C,0.144,F1_L1_B -> JR_F1 -> F1_L1_LANE_SWITCH_S2 -> F1_L2_LANE_SWITCH_S2 -> F1_L2_C,0.199333,True,False,True,True

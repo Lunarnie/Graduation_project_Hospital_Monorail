@@ -1,0 +1,7 @@
+﻿floor,switch_id,side,position_on_straight_y_mm,connects,directions,resource_id,path_length_mm_assumed,actuation_delay_s_assumed
+F1,S1,left,820.0,L1 <-> L2,bidirectional,switch:F1:S1_LEFT_STRAIGHT,140.0,2.0
+F1,S2,right,1180.0,L1 <-> L2,bidirectional,switch:F1:S2_RIGHT_STRAIGHT,140.0,2.0
+F1,S3,central bypass midpoint,,BYPASS_L1 <-> BYPASS_L2; either lane -> WAIT_SPUR,bidirectional crossover; one-way turnout to WAIT,switch:F1:S3_CROSSOVER / S3_TO_WAIT,140.0,2.0
+F2,S1,left,820.0,L1 <-> L2,bidirectional,switch:F2:S1_LEFT_STRAIGHT,140.0,2.0
+F2,S2,right,1180.0,L1 <-> L2,bidirectional,switch:F2:S2_RIGHT_STRAIGHT,140.0,2.0
+F2,S3,central bypass midpoint,,BYPASS_L1 <-> BYPASS_L2; either lane -> WAIT_SPUR,bidirectional crossover; one-way turnout to WAIT,switch:F2:S3_CROSSOVER / S3_TO_WAIT,140.0,2.0
